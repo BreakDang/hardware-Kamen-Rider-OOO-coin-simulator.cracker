@@ -49,6 +49,18 @@ Bill of Materials (BOM)‌
 ‌7.BAT54Sショットキーダイオード‌、SOT-23パッケージ、内部は2素子直列。
 ‌8.8ピンDIPスイッチ‌、1.27 mmピッチ。
 
+可以自己去官网下载MPLABX-v5.50-windows-installer.exe与xc8-v4.00-full-install-windows-x64-installer.exe。注意不听劝的可以尝试安装MPLABX的最新版本---包您找不到对应烧录器型号完全无法使用
+You can download MPLABX-v5.50-windows-installer.exe and xc8-v4.00-full-install-windows-x64-installer.exe from the official website yourself. Note: if you insist on ignoring this advice and try installing the latest version of MPLABX — guaranteed you won't find the matching programmer model and it simply won't work at all.
+MPLABX-v5.50-windows-installer.exe と xc8-v4.00-full-install-windows-x64-installer.exe は、ご自身で公式サイトからダウンロードできます。注意：忠告を聞かずに MPLABX の最新版をインストールしようとすると、対応するライタの型番が見つからず、まったく使えなくなります。
+
+主程序hex文件已经给出，大家可以直接加载烧录。
+The main program HEX file is provided — ready for direct loading and flashing.
+メインプログラムのHEXファイルは提供済みです。そのままロードして書き込みできます。
+
+烧录程序后请擦拭引脚上的污渍并确保每个拨码卡关都能单独准确识别到它对应的编码
+After flashing the program, please wipe off any dirt on the pins and make sure each DIP switch can individually and accurately recognize its corresponding code.
+プログラムを書き込んだ後、ピン上の汚れを拭き取り、各ディップスイッチがそれぞれ対応するコードを単独で正確に認識できることを確認してください。
+
 那么欢迎下载使用程序
 well，welcome to "dangload" the program
 それでは、プログラムをダウンロードしてご利用ください。
