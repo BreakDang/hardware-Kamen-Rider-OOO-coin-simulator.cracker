@@ -16,3 +16,39 @@ This guy stole cash from his roommates multiple times in 2020. After two roommat
 在我指出他带货的商品利润率实在高后他依旧我行我素帮助厂家痛宰顾客，所以这个硬币破解器以他偷钱塞进裆部来命名，在中文里“裆”的读音是“dang”，发音与英文的“down”近似。
 After I pointed out that the profit margin on the products he was promoting was really high, he still went his own way and helped the manufacturer fleece customers. So this coin simulator is named after him stuffing stolen money into his crotch — in Chinese, "裆" (crotch) is pronounced "dang," which sounds close to the English "down."
 彼が販売促進している商品の利益率が実に高いと私が指摘した後も、彼は相変わらず我が道を行き、メーカーとともに客を搾り取るのを手助けしていた。だからこのコインシミュレーターは、彼が盗んだ物を股間に押し込んだことにちなんで名付けられた。中国語で「裆」は「dang」と読み、その発音は英語の「down」に近い。
+
+好了， 让我们回到ooo硬币破解器的问题上来，通过切换8位拨码开关来控制ooo硬币破解器发送全部255个RFID编码，识别距离超过7mm够联动dx刷盘玩了。除此之外因为自己控制芯片里的程序我还可以实现一些特殊玩法，比如一个硬币发射一套联组的三个硬币的编码，或者烧录上假面骑士wizard程序联动wizard腰带。
+Okay, back to the OOO coin Cracker issue. By toggling an 8-bit DIP switch, I can get the OOO coin Cracker to transmit all 255 RFID codes; with a read range of over 7 mm, that's enough to link it up with the DX scanner and have some fun. On top of that, since I'm the one controlling the program inside the chip, I can also pull off some special tricks — for example, making a single coin emit the codes of all three coins in one combo, or flashing it with the Kamen Rider Wizard program so it links up with the Wizard Driver.
+では、OOOメダルクラッカーの件に戻りましょう。8ビットのDIPスイッチを切り替えることで、OOOメダルクラッカーから255個すべてのRFIDコードを送信させることができ、認識距離が7mmを超えれば、DXスキャナーと連動して遊ぶのに十分です。さらに、チップ内のプログラムは自分で制御しているので、特別な遊び方もいくつか実現できます。たとえば、メダル1枚で1つのコンボ（連組）の3枚分のコードを送信したり、仮面ライダーウィザードのプログラムを書き込んでウィザードドライバーと連動させたりできます。
+
+材料清单
+1.pic芯片烧录器pickit3.5
+2.pic16LF1503封装I/ST、14脚芯片,必须LF系列F的不行，画板时不要用嘉立创官方标准封装，会导致芯片引脚根部连锡不好维修
+3.220pf NPO高频电容0603封装，一定要npo，普通电容不行
+4.330pf NPO高频电容0603封装，一定要npo，普通电容不行
+5.10K电阻0603封装
+6.磁导率0.1mm50U电磁波吸波材料
+7.BAT54S肖特基二极管SOT-23 封装，内部为双管串联
+8.8pin1.27间距拨码开关
+Bill of Materials (BOM)‌
+1.PIC chip programmer ‌PICkit 3.5‌
+‌2.PIC16LF1503‌ in ‌I/ST‌ package, 14-pin; must be the ‌LF series‌ — the F version is not acceptable. When doing PCB layout, do not use the JLC official standard 3.footprint, as it causes solder bridging at the chip pin root that is hard to repair.
+4.‌220 pF NPO high-frequency capacitor‌, 0603 package; must be NPO — ordinary capacitors are not acceptable.
+‌5.330 pF NPO high-frequency capacitor‌, 0603 package; must be NPO — ordinary capacitors are not acceptable.
+‌6.10 K resistor‌, 0603 package.
+‌7.Electromagnetic wave absorbing material‌, 0.1 mm thick, permeability 50 U.
+‌8.BAT54S Schottky diode‌, SOT-23 package, internally two diodes in series.
+‌9.8-pin DIP switch‌, 1.27 mm pitch.
+部品リスト（BOM）‌
+1.PICチップ書き込み器 ‌PICkit 3.5‌
+‌2.PIC16LF1503‌、‌I/ST‌パッケージ、14ピン。‌LFシリーズ必須‌で、F品は不可。基板設計時は嘉立創（JLC）公式の標準フットプリントを使用しないこと。チップのピン根部で半田ブリッジが発生し、修理が困難になる。
+‌3.220 pF NPO高周波コンデンサ‌、0603パッケージ。‌NPO必須‌、一般品は不可。
+4.‌330 pF NPO高周波コンデンサ‌、0603パッケージ。‌NPO必須‌、一般品は不可。
+‌5.10 KΩ抵抗‌、0603パッケージ。
+‌6.電磁波吸収材‌、厚さ0.1 mm、透磁率50 U。
+‌7.BAT54Sショットキーダイオード‌、SOT-23パッケージ、内部は2素子直列。
+‌8.8ピンDIPスイッチ‌、1.27 mmピッチ。
+
+那么欢迎下载使用程序
+well，welcome to "dangload" the program
+それでは、プログラムをダウンロードしてご利用ください。
